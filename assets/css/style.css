@@ -1,0 +1,37 @@
+/* Body and Main margins */
+body {
+    margin: 0;
+}
+main{
+    margin: 2em;
+}
+
+header{
+    background-color: rgb(30, 152, 228); 
+    height: 120px;
+    background-image: url(../img/pattern.png);
+}
+#logo {
+    width: 250px;
+    padding-left: 2em;
+    padding-top: 2em;
+
+}
+.evidenza {
+    color: rgb(0, 213, 255);
+}
+
+h1 {
+    color: black;
+    font-size: 2.6em;
+    margin: 0;
+}
+#byline {
+    margin-top: 0%;
+    color: gray;
+    padding-top: 1px;
+}
+.img_description {
+    font-size: 0.8em;
+    margin: 0;
+}
