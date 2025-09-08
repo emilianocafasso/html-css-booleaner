@@ -1,10 +1,10 @@
-/* Body and Main margins */
 body {
     margin: 0;
 }
 main{
     margin: 2em;
 }
+/* body and main margins */
 
 header{
     background-color: rgb(30, 152, 228); 
@@ -15,12 +15,10 @@ header{
     width: 250px;
     padding-left: 2em;
     padding-top: 2em;
-
 }
 .evidenza {
     color: rgb(0, 213, 255);
 }
-
 h1 {
     color: black;
     font-size: 2.5em;
@@ -30,6 +28,7 @@ h1 {
     margin-top: 0%;
     color: gray;
 }
+/* all title */
 
 div {
     margin-bottom: 1.5em;
@@ -39,7 +38,25 @@ div {
     font-size: 0.8em;
     margin: 0;
 }
+/* images section */
 
-.lorem {
+.highlight {
     background-color: yellow;
+/* highlighting */
+
 }
+table {
+    border-collapse: collapse;
+    width: 100%;
+    vertical-align: middle;
+}
+thead {
+    background-color: rgba(31,169,229,255);
+    color: white;
+    height: auto;
+    font-weight: bold;
+}
+.colored_row{ 
+    background-color: rgba(177,228,242,255)
+}
+/* table */
