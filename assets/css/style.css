@@ -7,7 +7,7 @@ main{
 /* body and main margins */
 
 header{
-    background-color: rgb(30, 152, 228); 
+    background-color: rgba(78,160,255,255); 
     height: 120px;
     background-image: url(../img/pattern.png);
 }
@@ -42,13 +42,19 @@ div {
 
 .highlight {
     background-color: yellow;
-/* highlighting */
+/* highlighted text*/
 
 }
 table {
     border-collapse: collapse;
     width: 100%;
     vertical-align: middle;
+}
+.narrow{
+    width: 20%;
+}
+.widest{
+    width: 100%;
 }
 thead {
     background-color: rgba(31,169,229,255);
